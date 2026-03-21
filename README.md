@@ -1,5 +1,17 @@
 # 📊 Life Expectancy Prediction Project
 
+## Dashboard Overview
+
+### Page 1 - EDA
+
+![EDA](/Images/EDA.png)
+
+### Page 2 - LinearRegression vs SVR
+
+![LinearRegression vs SVR](/Images/LinearRegression_vs_SVR.png)
+
+[View interactive dashboard here on the Tableau](https://public.tableau.com/views/BTL_17634609058810/Dashboard2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
 ## 🎯 Mục tiêu
 Xác định các yếu tố kinh tế - xã hội ảnh hưởng mạnh nhất đến tuổi thọ trung bình (Life Expectancy at Birth) bằng Machine Learning.
 
@@ -295,14 +307,6 @@ Project này trình bày quy trình **hoàn chỉnh** để:
 
 ---
 
-## 👨‍💻 Tác giả
-- **Sinh viên:** 
-- **MSSV:**
-- **Môn học:**
-- **Học kỳ:**
-
----
-
 ## 📞 Hỗ trợ
 
 Nếu có vấn đề khi chạy code:
@@ -310,7 +314,3 @@ Nếu có vấn đề khi chạy code:
 2. Cài đặt đầy đủ thư viện
 3. Xem lại console output để biết lỗi cụ thể
 4. Kiểm tra dữ liệu đầu vào
-
----
-
-**🎉 Good luck with your project!**
